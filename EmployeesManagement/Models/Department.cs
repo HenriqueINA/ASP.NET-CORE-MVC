@@ -11,6 +11,6 @@ public string Nome { get; set; } = string.Empty;
 [StringLength(100)]
 public string Localizacao { get; set; } = string.Empty;
 
-public boolean Ativo { get; set; } = false;
+public bool Ativo { get; set; } = false;
 }
 }
