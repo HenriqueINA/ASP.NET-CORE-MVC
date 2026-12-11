@@ -1,0 +1,22 @@
+@model EmployeesManagement.Models.Section
+@{
+    ViewData["Title"] = "Novo Cargo";
+}
+<h1>Novo Cargo</h1>
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div class="mb-3">
+        <label asp-for="Cargo" class="form-label"></label>
+        <input asp-for="Cargo" class="form-control" />
+        <span asp-validation-for="Cargo" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Activo" class="form-label"></label>
+        <input asp-for="Activo" class="form-control" />
+        <span asp-validation-for="Activo" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Guardar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>

@@ -14,11 +14,6 @@ namespace EmployeesManagement.Controllers
             _context = context;
         }
 
-        /*public IActionResult Index()
-        {
-            return View();
-        }*/
-
         public async Task<IActionResult> Index()
         {
             var listaEmpregados2 = await _context.Employees.ToListAsync();
